@@ -1,0 +1,58 @@
+2026-04-01T18:20:43.162Z [INFO]: ========================================
+2026-04-01T18:20:43.169Z [INFO]: AttendSync Agent v2.0.0
+2026-04-01T18:20:43.170Z [INFO]: ========================================
+2026-04-01T18:20:43.170Z [INFO]: Device: Main Office
+2026-04-01T18:20:43.171Z [INFO]: Database: postgresql://192.168.1.100:5432/zkteco_db
+2026-04-01T18:20:43.172Z [INFO]: Sync Interval: 5 minutes
+2026-04-01T18:20:43.173Z [INFO]: PostgreSQL connection pool created
+2026-04-01T18:21:04.218Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:21:04.219Z [INFO]: ❌ Database connection failed
+2026-04-01T18:21:04.235Z [INFO]: Sync scheduled every 5 minutes
+2026-04-01T18:21:04.247Z [INFO]: ========================================
+2026-04-01T18:21:04.248Z [INFO]: Web UI running at: http://localhost:3000
+2026-04-01T18:21:04.248Z [INFO]: ========================================
+2026-04-01T18:21:14.281Z [INFO]: ========== Starting sync: 1775067674281-xfp72ja28 ==========
+2026-04-01T18:21:14.411Z [INFO]: Syncing attendance from 2026-03-31T18:20:43.145Z to 2026-04-01T18:21:14.411Z
+2026-04-01T18:21:35.477Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:21:35.477Z [INFO]: No new attendance records found
+2026-04-01T18:21:40.294Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:00.296Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:01.742Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:22.782Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:30.158Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:25:00.760Z [INFO]: ========== Starting sync: 1775067900760-gwn9snjxe ==========
+2026-04-01T18:25:00.761Z [INFO]: Syncing attendance from 2026-04-01T18:21:14.411Z to 2026-04-01T18:25:00.761Z
+2026-04-01T18:25:21.809Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:25:21.810Z [INFO]: No new attendance records found
+2026-04-01T18:55:00.263Z [INFO]: ========== Starting sync: 1775069700263-4n0qvoygo ==========
+2026-04-01T18:55:00.265Z [INFO]: Syncing attendance from 2026-04-01T18:25:00.761Z to 2026-04-01T18:55:00.265Z
+2026-04-01T18:55:21.319Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:55:21.320Z [INFO]: No new attendance records found
+2026-04-01T19:00:00.975Z [INFO]: ========== Starting sync: 1775070000975-9t62uy3r8 ==========
+2026-04-01T19:00:00.977Z [INFO]: Syncing attendance from 2026-04-01T18:55:00.265Z to 2026-04-01T19:00:00.977Z
+2026-04-01T19:00:21.999Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:00:22.001Z [INFO]: No new attendance records found
+2026-04-01T19:05:00.983Z [INFO]: ========== Starting sync: 1775070300983-rjayy5izo ==========
+2026-04-01T19:05:00.984Z [INFO]: Syncing attendance from 2026-04-01T19:00:00.977Z to 2026-04-01T19:05:00.984Z
+2026-04-01T19:05:22.012Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:05:22.013Z [INFO]: No new attendance records found
+2026-04-01T19:10:00.046Z [INFO]: ========== Starting sync: 1775070600046-1lub9csiv ==========
+2026-04-01T19:10:00.079Z [INFO]: Syncing attendance from 2026-04-01T19:05:00.984Z to 2026-04-01T19:10:00.079Z
+2026-04-01T19:10:21.274Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:10:21.281Z [INFO]: No new attendance records found
+2026-04-01T19:15:00.203Z [INFO]: ========== Starting sync: 1775070900203-eyrt9l87m ==========
+2026-04-01T19:15:00.211Z [INFO]: Syncing attendance from 2026-04-01T19:10:00.079Z to 2026-04-01T19:15:00.211Z
+2026-04-01T19:15:21.257Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:15:21.258Z [INFO]: No new attendance records found
+2026-04-01T19:20:00.120Z [INFO]: ========== Starting sync: 1775071200120-5l5s3i78b ==========
+2026-04-01T19:20:00.123Z [INFO]: Syncing attendance from 2026-04-01T19:15:00.211Z to 2026-04-01T19:20:00.123Z
+2026-04-01T19:20:21.158Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:20:21.160Z [INFO]: No new attendance records found
+2026-04-01T19:25:00.096Z [INFO]: ========== Starting sync: 1775071500096-8eb3s9v34 ==========
+2026-04-01T19:25:00.098Z [INFO]: Syncing attendance from 2026-04-01T19:20:00.123Z to 2026-04-01T19:25:00.098Z
+2026-04-01T19:25:21.128Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:25:21.133Z [INFO]: No new attendance records found
+2026-04-01T19:30:00.856Z [INFO]: ========== Starting sync: 1775071800856-4f93sc9tm ==========
+2026-04-01T19:30:00.858Z [INFO]: Syncing attendance from 2026-04-01T19:25:00.098Z to 2026-04-01T19:30:00.858Z
+2026-04-01T19:30:21.918Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:30:21.919Z [INFO]: No new attendance records found

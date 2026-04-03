@@ -1,0 +1,16 @@
+2026-04-01T18:21:04.218Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:21:35.477Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:21:40.294Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:00.296Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:01.742Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:22.782Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:22:30.158Z [ERROR]: Database connection test failed: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:25:21.809Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T18:55:21.319Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:00:21.999Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:05:22.012Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:10:21.274Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:15:21.257Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:20:21.158Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:25:21.128Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
+2026-04-01T19:30:21.918Z [ERROR]: Error fetching attendance: connect ETIMEDOUT 192.168.1.100:5432
